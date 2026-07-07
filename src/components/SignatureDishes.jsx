@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import sandwichImg from "../assets/obliss_sandwich.jpg";
 
 export default function SignatureDishes({ onOpenReservation }) {
   const dishes = [
@@ -9,7 +10,7 @@ export default function SignatureDishes({ onOpenReservation }) {
       price: "₹169",
       description: "A huge, triple-layered grilled sandwich loaded with fresh veggies, corn, marinated paneer cubes, and a blend of custom spices with abundant melt-in-your-mouth mozzarella cheese.",
       ingredients: "Marinated Paneer, Corn, Spicy Obliss Mayo, Mozzarella, Capsicum",
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXut5oStlmPVK6ORVGRuCDXOuGEt02eZJCT-0SJZ5uZHEkjUbtWYcBPLqlFNGwBZ5P5JpiThfIuxVHA-az4rQr6QqFDGq0I5MV8s1FvIO24BbGYSRJxSe5CXVohvp2o_MGwXVLVJ15U4GMr5Uc6dSmYCyVeOwTkd5OwPu_9AMJtRUR_VNbT5x7NgG5vS3akg4xTjPM91wapZrrzDLkWV-pm1-CkIwAFMWl3rz0DeOBQB58y3Ll9bVStAASA",
+      image: sandwichImg,
       reverse: false
     },
     {
