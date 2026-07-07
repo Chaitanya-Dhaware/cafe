@@ -16,9 +16,9 @@ export default function Gallery() {
       subtitle: "Relaxing Ambience"
     },
     {
-      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuDhIG3L4uGYOivUYuIX5zHGmq37UVLbeJTJDcMw15suCfIPRExy7Ds_FAQFT-nc733itjC-onmaCqezPmKgsy3guYmM6QCeRxLRwL6ptK9jnpo_jsBAYC1qPBDX7NZmmEgn5IRzeCHEYPfNN7mFxvAhJVUcJBPAdYyNp5bS895OsRxtfdvL-7QpesEYn0L795xNQan1KvRo_nDl-MDOdzaSjHZEDtx_PirKSkxPN9378W5k5ozHKPGpr7zqg-x5mxcfSg",
-      title: "Birthday Decoration Setup",
-      subtitle: "Special Celebrations"
+      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuDPvR6i0eZI-0MpdfAD3VwyPAFdeug3AiFnF_TeGhOgzcvT0E5DAIdJJd8Vz1znEOaK5RIJA916S7mDAtkdHEN3Ek5Fol9j_xzC4w49032JvimZ1n4V1NIxyfefa7tQBYcT44ubtHjZaRc3cdnN-xO3jEiZ9isJ9-qRaqPn3adyAfAhV5B6UPNoj36aW9N1HuHUgs0yGmU2_vEYKe-4QzZJMcNnjvo7GYwCPchx6GDH-hFLYK17NY0kCkcyrjTfraem3g",
+      title: "Beautiful Indoor Seating",
+      subtitle: "Cozy Ambience"
     },
     {
       url: "https://lh3.googleusercontent.com/aida-public/AB6AXuBT3dvUkX514lLEe50pNvme1cWTmey7m-OmaGpzT-J0sh841-GnrjjAhtIGZh7F_LtGuBYJNDZ3BfDT11vjzYZ1WnTEjmYtpMyhEOaKPr1iduAzNoFZYhYmd_oJowfNQaYAc7q67OAzxs6rx6VS_urOY5qRsqIT8pd8aXZEpNlblALssk5YvuFkHWaGScluOW64c73-Uw0OU9Y3CDCUUns5w6ypW2mvgvSbdM9FBx3PZKCWWePilervNRhm5pxo5ymLeg",
@@ -31,9 +31,9 @@ export default function Gallery() {
       subtitle: "Craft Fast Food"
     },
     {
-      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuC-tKbQB28VTAHOBe7hpM4jxuvRZ1ikdoNzRXSuj9y4361F7AW_hnRGED_QOqsLDt0BCaQHfaAbE0xUmQax2GnDIFHUpdL8BeXhTZ0FRMgUnbc1idKqQUSJP5TxlX3aiMSI0HUYdVze7-fa8mfwfopdJJvSluvfXyu9DE76oJDbFhHnIaApMt_ebrL8xU_eyXUbx77pGVs1fj0zQeuJBySf7q2f7-Hoi6fuoCe8w3tDuzTGkmqRQwuTTL0bCK0ysJgR-w",
-      title: "Moments of Togetherness",
-      subtitle: "Happy Customer Smiles"
+      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuBkEWhxqYqXcJR9c2ZsIBQLbcSSGBPXrhkg02kAfmdpGn2Cbs7ydaVAxvzTnF9BGHUymGJCDbov-FmUL-BFcSqi8lxbNgo6ziydX112kopGtQrC2Ua0uNi56-MELcPt6l8Ly8cCtjEDsomjuxcar1qS43qxuYgEv-CUg3HkNIGjHqZJHT7jIn6xvz4HepteFFSkpiTx1jNGMV1OST9sjskPSbpFqywR2EoAqYNya-fabJu7u1odm0hF",
+      title: "Anniversary & Celebrations Area",
+      subtitle: "Special Gatherings"
     }
   ];
 

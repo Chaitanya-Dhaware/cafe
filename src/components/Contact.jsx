@@ -103,7 +103,7 @@ export default function Contact({ onOpenReservation }) {
             {/* Embedded Google Map (Nagpur Nandanvan locator) */}
             <iframe
               title="Cafe O'Bliss Location Map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m4!2s0x3bd4c0baee506b3f:0x5e5332f146fc1d51!2sNandanvan,+Nagpur,+Maharashtra!5m2!1sde!2sde"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.464197368551!2d79.11470437430755!3d21.133917883908865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0c1bdf7fec3%3A0x8e8749a909623e16!2sNandanvan%2C%20Nagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
               className="w-full h-full border-0 grayscale opacity-90 hover:grayscale-0 transition-all duration-500"
               allowFullScreen=""
               loading="lazy"
